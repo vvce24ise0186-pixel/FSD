@@ -1,0 +1,11 @@
+{
+  "name": "experiment-11-server-side-sessions",
+  "version": "1.0.0",
+  "description": "Traditional server-side session management using Express",
+  "main": "app.js",
+  "scripts": { "start": "node app.js" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-session": "^1.18.1"
+  }
+}

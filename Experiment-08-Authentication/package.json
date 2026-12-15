@@ -1,0 +1,12 @@
+{
+  "name": "experiment-08-authentication",
+  "version": "1.0.0",
+  "description": "Express authentication API using bcrypt and MongoDB",
+  "main": "app.js",
+  "scripts": { "start": "node app.js" },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "experiment-12-jwt-authentication",
+  "version": "1.0.0",
+  "description": "JWT authentication and protected routes using Express",
+  "main": "app.js",
+  "scripts": { "start": "node app.js" },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
